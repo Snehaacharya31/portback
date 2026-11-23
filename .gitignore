@@ -1,4 +1,7 @@
 node_modules
 dist
 .env
-build
+build. 
+server/.env 
+.env 
+server/.env 
